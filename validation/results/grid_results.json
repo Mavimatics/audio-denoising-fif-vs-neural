@@ -1,0 +1,422 @@
+[
+  {
+    "noise": "white",
+    "snr": 0,
+    "method": "noisy",
+    "si_sdr": -0.034533435957086835,
+    "stoi": 0.9038423503834161
+  },
+  {
+    "noise": "white",
+    "snr": 0,
+    "method": "fif",
+    "si_sdr": 7.063259236167296,
+    "stoi": 0.9048915889477958
+  },
+  {
+    "noise": "white",
+    "snr": 0,
+    "method": "wiener_dd",
+    "si_sdr": 11.053574515884964,
+    "stoi": 0.9094396978219901
+  },
+  {
+    "noise": "white",
+    "snr": 0,
+    "method": "rnnoise",
+    "si_sdr": 10.062451095159641,
+    "stoi": 0.9186838728107337
+  },
+  {
+    "noise": "white",
+    "snr": 5,
+    "method": "noisy",
+    "si_sdr": 4.981194178099021,
+    "stoi": 0.9551476938289588
+  },
+  {
+    "noise": "white",
+    "snr": 5,
+    "method": "fif",
+    "si_sdr": 5.869280811459882,
+    "stoi": 0.8844209453496473
+  },
+  {
+    "noise": "white",
+    "snr": 5,
+    "method": "wiener_dd",
+    "si_sdr": 14.683825468495959,
+    "stoi": 0.9568849508248828
+  },
+  {
+    "noise": "white",
+    "snr": 5,
+    "method": "rnnoise",
+    "si_sdr": 12.745326341729266,
+    "stoi": 0.9501066998464068
+  },
+  {
+    "noise": "white",
+    "snr": 10,
+    "method": "noisy",
+    "si_sdr": 9.989421447951976,
+    "stoi": 0.9814577436745516
+  },
+  {
+    "noise": "white",
+    "snr": 10,
+    "method": "fif",
+    "si_sdr": 6.4317083469518,
+    "stoi": 0.9015178434029927
+  },
+  {
+    "noise": "white",
+    "snr": 10,
+    "method": "wiener_dd",
+    "si_sdr": 17.581681775735337,
+    "stoi": 0.9752118468982234
+  },
+  {
+    "noise": "white",
+    "snr": 10,
+    "method": "rnnoise",
+    "si_sdr": 14.535000338085284,
+    "stoi": 0.9734781177622307
+  },
+  {
+    "noise": "pink",
+    "snr": 0,
+    "method": "noisy",
+    "si_sdr": 1.7242094240101415,
+    "stoi": 0.8555764484802003
+  },
+  {
+    "noise": "pink",
+    "snr": 0,
+    "method": "fif",
+    "si_sdr": -53.64882176269198,
+    "stoi": 0.4696871948133472
+  },
+  {
+    "noise": "pink",
+    "snr": 0,
+    "method": "wiener_dd",
+    "si_sdr": 2.5709239279871445,
+    "stoi": 0.844002799512364
+  },
+  {
+    "noise": "pink",
+    "snr": 0,
+    "method": "rnnoise",
+    "si_sdr": 8.871192160095337,
+    "stoi": 0.8788670569837391
+  },
+  {
+    "noise": "pink",
+    "snr": 5,
+    "method": "noisy",
+    "si_sdr": 6.692686235512323,
+    "stoi": 0.9293798843732175
+  },
+  {
+    "noise": "pink",
+    "snr": 5,
+    "method": "fif",
+    "si_sdr": -55.08209101256622,
+    "stoi": 0.47153252101218934
+  },
+  {
+    "noise": "pink",
+    "snr": 5,
+    "method": "wiener_dd",
+    "si_sdr": 7.624042635606141,
+    "stoi": 0.9152461473164529
+  },
+  {
+    "noise": "pink",
+    "snr": 5,
+    "method": "rnnoise",
+    "si_sdr": 11.768685168709073,
+    "stoi": 0.9308886336551595
+  },
+  {
+    "noise": "pink",
+    "snr": 10,
+    "method": "noisy",
+    "si_sdr": 11.674089411725683,
+    "stoi": 0.9701426874722743
+  },
+  {
+    "noise": "pink",
+    "snr": 10,
+    "method": "fif",
+    "si_sdr": 7.609885626444115,
+    "stoi": 0.910215611887734
+  },
+  {
+    "noise": "pink",
+    "snr": 10,
+    "method": "wiener_dd",
+    "si_sdr": 12.71840249486093,
+    "stoi": 0.9569868911412865
+  },
+  {
+    "noise": "pink",
+    "snr": 10,
+    "method": "rnnoise",
+    "si_sdr": 14.097921345054583,
+    "stoi": 0.9647141227573633
+  },
+  {
+    "noise": "waterfall",
+    "snr": 0,
+    "method": "noisy",
+    "si_sdr": 0.382062088338717,
+    "stoi": 0.8335011384642246
+  },
+  {
+    "noise": "waterfall",
+    "snr": 0,
+    "method": "fif",
+    "si_sdr": -47.18833047484175,
+    "stoi": 0.40730217529823987
+  },
+  {
+    "noise": "waterfall",
+    "snr": 0,
+    "method": "wiener_dd",
+    "si_sdr": 2.9647119859720634,
+    "stoi": 0.8236457984442791
+  },
+  {
+    "noise": "waterfall",
+    "snr": 0,
+    "method": "rnnoise",
+    "si_sdr": 8.102846687104789,
+    "stoi": 0.861437048707029
+  },
+  {
+    "noise": "waterfall",
+    "snr": 5,
+    "method": "noisy",
+    "si_sdr": 5.407319437484964,
+    "stoi": 0.9084421875149546
+  },
+  {
+    "noise": "waterfall",
+    "snr": 5,
+    "method": "fif",
+    "si_sdr": 2.3694988835173625,
+    "stoi": 0.8304077002181418
+  },
+  {
+    "noise": "waterfall",
+    "snr": 5,
+    "method": "wiener_dd",
+    "si_sdr": 8.229480306369084,
+    "stoi": 0.8975178605962305
+  },
+  {
+    "noise": "waterfall",
+    "snr": 5,
+    "method": "rnnoise",
+    "si_sdr": 11.165836397692585,
+    "stoi": 0.9142447380499165
+  },
+  {
+    "noise": "waterfall",
+    "snr": 10,
+    "method": "noisy",
+    "si_sdr": 10.42137353245343,
+    "stoi": 0.9561298018789287
+  },
+  {
+    "noise": "waterfall",
+    "snr": 10,
+    "method": "fif",
+    "si_sdr": 2.9887695513832084,
+    "stoi": 0.865635865433332
+  },
+  {
+    "noise": "waterfall",
+    "snr": 10,
+    "method": "wiener_dd",
+    "si_sdr": 13.683988543545462,
+    "stoi": 0.9489794689654534
+  },
+  {
+    "noise": "waterfall",
+    "snr": 10,
+    "method": "rnnoise",
+    "si_sdr": 13.6404658982106,
+    "stoi": 0.9524238921105667
+  },
+  {
+    "noise": "transient",
+    "snr": 0,
+    "method": "noisy",
+    "si_sdr": 9.189014518516526,
+    "stoi": 0.9620158102999935
+  },
+  {
+    "noise": "transient",
+    "snr": 0,
+    "method": "fif",
+    "si_sdr": 13.072008928538462,
+    "stoi": 0.9575632618036886
+  },
+  {
+    "noise": "transient",
+    "snr": 0,
+    "method": "wiener_dd",
+    "si_sdr": 8.918166094820503,
+    "stoi": 0.9496134129599886
+  },
+  {
+    "noise": "transient",
+    "snr": 0,
+    "method": "rnnoise",
+    "si_sdr": 12.10528000059228,
+    "stoi": 0.9717746709121877
+  },
+  {
+    "noise": "transient",
+    "snr": 5,
+    "method": "noisy",
+    "si_sdr": 10.751401602142725,
+    "stoi": 0.9702539854839098
+  },
+  {
+    "noise": "transient",
+    "snr": 5,
+    "method": "fif",
+    "si_sdr": 13.717275975489391,
+    "stoi": 0.964209637957213
+  },
+  {
+    "noise": "transient",
+    "snr": 5,
+    "method": "wiener_dd",
+    "si_sdr": 10.40372135541524,
+    "stoi": 0.9570920626956748
+  },
+  {
+    "noise": "transient",
+    "snr": 5,
+    "method": "rnnoise",
+    "si_sdr": 13.14988956697556,
+    "stoi": 0.9785982210530795
+  },
+  {
+    "noise": "transient",
+    "snr": 10,
+    "method": "noisy",
+    "si_sdr": 12.917643212771278,
+    "stoi": 0.9780109573555746
+  },
+  {
+    "noise": "transient",
+    "snr": 10,
+    "method": "fif",
+    "si_sdr": 14.255195851936968,
+    "stoi": 0.9703905364596865
+  },
+  {
+    "noise": "transient",
+    "snr": 10,
+    "method": "wiener_dd",
+    "si_sdr": 12.386636173254788,
+    "stoi": 0.9644778047867395
+  },
+  {
+    "noise": "transient",
+    "snr": 10,
+    "method": "rnnoise",
+    "si_sdr": 13.863594961549783,
+    "stoi": 0.984463858523009
+  },
+  {
+    "noise": "babble",
+    "snr": 0,
+    "method": "noisy",
+    "si_sdr": 0.008458399453452479,
+    "stoi": 0.7269808603450809
+  },
+  {
+    "noise": "babble",
+    "snr": 0,
+    "method": "fif",
+    "si_sdr": -0.8354141086701173,
+    "stoi": 0.6906913780443341
+  },
+  {
+    "noise": "babble",
+    "snr": 0,
+    "method": "wiener_dd",
+    "si_sdr": -0.24092531263606135,
+    "stoi": 0.6848010121777174
+  },
+  {
+    "noise": "babble",
+    "snr": 0,
+    "method": "rnnoise",
+    "si_sdr": 0.11885781467206954,
+    "stoi": 0.7174869278361155
+  },
+  {
+    "noise": "babble",
+    "snr": 5,
+    "method": "noisy",
+    "si_sdr": 5.005063754506959,
+    "stoi": 0.8423507510380386
+  },
+  {
+    "noise": "babble",
+    "snr": 5,
+    "method": "fif",
+    "si_sdr": 3.3747730758483567,
+    "stoi": 0.7996032704282945
+  },
+  {
+    "noise": "babble",
+    "snr": 5,
+    "method": "wiener_dd",
+    "si_sdr": 5.272730203402547,
+    "stoi": 0.8147563828461422
+  },
+  {
+    "noise": "babble",
+    "snr": 5,
+    "method": "rnnoise",
+    "si_sdr": 5.282761489657632,
+    "stoi": 0.841575038225974
+  },
+  {
+    "noise": "babble",
+    "snr": 10,
+    "method": "noisy",
+    "si_sdr": 10.002946621124266,
+    "stoi": 0.9203115548207225
+  },
+  {
+    "noise": "babble",
+    "snr": 10,
+    "method": "fif",
+    "si_sdr": 6.746962353618437,
+    "stoi": 0.8832337443680142
+  },
+  {
+    "noise": "babble",
+    "snr": 10,
+    "method": "wiener_dd",
+    "si_sdr": 10.495448676117384,
+    "stoi": 0.90546911117304
+  },
+  {
+    "noise": "babble",
+    "snr": 10,
+    "method": "rnnoise",
+    "si_sdr": 9.903727927840176,
+    "stoi": 0.9223915864289727
+  }
+]

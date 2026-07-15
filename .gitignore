@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+rnnoise/
+*.wav
+!examples/*.wav

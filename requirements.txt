@@ -1,0 +1,9 @@
+iterativefiltering==1.0.4
+pyFFTW==0.15.1
+librosa==0.11.0
+soundfile==0.14.0
+numpy
+scipy
+pandas
+pystoi
+noisereduce
